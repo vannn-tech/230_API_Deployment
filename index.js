@@ -1,22 +1,39 @@
-require("dotenv").config();
 const express = require("express");
-const db = require("./models");
-const apiRoutes = require("./routes/api");
+const connectDatabase = require("./config/db");
 
 const app = express();
-const PORT = process.env.PORT || 3000;
 
 app.use(express.json());
-app.use("/api", apiRoutes);
+app.use(express.urlencoded({ extended: true }));
 
-db.sequelize
-  .authenticate()
-  .then(() => {
-    console.log("Database connected.");
-    app.listen(PORT, () => {
-      console.log(`Server running on http://localhost:${PORT}`);
+let databaseReady = false;
+let databasePromise = null;
+
+app.use(async (req, res, next) => {
+  try {
+    if (!databaseReady) {
+      if (!databasePromise) {
+        databasePromise = connectDatabase();
+      }
+      await databasePromise;
+      databaseReady = true;
+    }
+    next();
+  } catch (error) {
+    console.error("Database initialization failed:", error.message);
+    databasePromise = null;
+    return res.status(500).json({
+      message: "Database initialization failed."
     });
-  })
-  .catch((err) => {
-    console.error("Unable to connect to the database:", err.message);
+  }
+});
+
+app.get("/", (req, res) => {
+  res.status(200).json({
+    message: "API Relasi Komik is running on Vercel!"
   });
+});
+
+app.use("/api", require("./routes/api"));
+
+module.exports = app;
