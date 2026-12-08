@@ -1,17 +1,14 @@
 Register
-<img width="1920" height="1080" alt="Screenshot 2026-11-24 113053" src="https://github.com/user-attachments/assets/9871f014-c5ba-424f-80d2-827739b59661" />
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/4a52916e-ca2d-4e45-9c79-de04a5498f6f" />
 
 Login
-<img width="1920" height="1080" alt="Screenshot 2026-11-24 113127" src="https://github.com/user-attachments/assets/3a5e712a-5913-41ac-afd5-80152eba552c" />
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/93cd679a-8b9e-4086-811f-c53a9247774f" />
 
 Post
-<img width="1920" height="1080" alt="Screenshot 2026-11-24 113606" src="https://github.com/user-attachments/assets/8c78a92f-45a0-4310-b903-8c2cb7f5fca5" />
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/1c2f4be2-a591-4459-9b63-21432535bbc6" />
 
 Get
-<img width="1920" height="1080" alt="Screenshot 2026-11-24 113701" src="https://github.com/user-attachments/assets/1dfecbb0-141c-4798-bfdf-af46de9aa97a" />
-
-Get id 1
-<img width="1920" height="1080" alt="Screenshot 2026-11-24 113716" src="https://github.com/user-attachments/assets/5ae41d2a-27ac-40e9-af51-105adbaef792" />
+<img width="1916" height="1078" alt="image" src="https://github.com/user-attachments/assets/9e3ca6b2-4d13-4478-b3c6-2c38524b5b6a" />
 
 Delete
-<img width="1920" height="1080" alt="Screenshot 2026-11-24 113743" src="https://github.com/user-attachments/assets/a94a2fb0-fd14-4b49-88ec-3dabf4e3c830" />
+<img width="1919" height="1072" alt="image" src="https://github.com/user-attachments/assets/619fcd01-b866-4d49-b697-06e536d2f4ec" />
